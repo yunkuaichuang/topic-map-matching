@@ -39,3 +39,7 @@ An agent skill: a reusable instruction set in [`SKILL.md`](SKILL.md) that tells 
 ## License
 
 AGPL-3.0 — see [LICENSE](LICENSE).
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=topic-map-matching).
